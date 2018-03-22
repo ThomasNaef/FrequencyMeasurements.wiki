@@ -10,7 +10,7 @@ This repository provides source code for
 
 
 We see the following benefits of an open source project:
-- Algorithms are clearly defined
+- [Algorithms](https://github.com/ThomasNaef/FrequencyMeasurements/wiki/Algorithms) are clearly defined
 - Benchmarks are reproducible and can be published in the same project
 - A bigger community is able to improve the quality of the issue
 - Project progress is faster and results are visible for everybody
