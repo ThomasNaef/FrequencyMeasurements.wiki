@@ -10,4 +10,9 @@
     * STFT
     * Hilbert transform
     * MUSIC
+  * Test Cases
+    * Clear Sinus
+    * Noisy
+    * Harmonics
+    * Frequency Change
   * Roadmap
