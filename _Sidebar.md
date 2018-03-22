@@ -10,7 +10,7 @@
     * STFT
     * Hilbert transform
     * MUSIC
-  * Test Cases
+  * [Test Cases](https://github.com/ThomasNaef/FrequencyMeasurements/wiki/Test-Cases)
     * Clear Sinus
     * Noisy
     * Harmonics
