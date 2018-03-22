@@ -1,4 +1,4 @@
-- Frequency measurement with the derivative
+- [Frequency measurement with the derivative](https://github.com/ThomasNaef/FrequencyMeasurements/wiki/Frequency-measurement-with-the-derivative)
 - Chirp Z transform
 - IpDFT
 - Kalman filtering
