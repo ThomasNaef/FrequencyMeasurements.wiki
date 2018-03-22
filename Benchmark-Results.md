@@ -1,5 +1,5 @@
 
-| Frequency measurement method                   | Error Sinus (Hz) | Error Noisy(Hz) | Error Harmonics(Hz) |
+| Frequency measurement method                   | Error Sinus (Hz) | Error Noisy (Hz) | Error Harmonics (Hz) |
 | ---------------------------------------------- | ------------- | ------------- | ------------- |
 | Frequency measurement with the derivative      |               |               |               |
 | Chirp Z transform                              |               |               |               |               
