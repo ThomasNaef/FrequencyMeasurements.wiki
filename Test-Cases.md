@@ -1,0 +1,4 @@
+- Clear Sinus
+- Noisy
+- Harmonics
+- Frequency Change
