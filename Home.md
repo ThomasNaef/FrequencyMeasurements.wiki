@@ -6,7 +6,7 @@ The definition of frequency measurement methods is necessary in order to obtain 
 This repository provides source code for 
 - the frequency measurement methods
 - reproduceable performance tests and accuracy analysis
-  [Benchmark Results](https://github.com/ThomasNaef/FrequencyMeasurements/wiki/Frequency-Measurement-Methods-Benchmark-Results)
+  [Benchmark Results](https://github.com/ThomasNaef/FrequencyMeasurements/wiki/Benchmark-Results)
 
 
 We see the following benefits of an open source project:
