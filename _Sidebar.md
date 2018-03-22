@@ -1,7 +1,7 @@
   * [Home](https://github.com/ThomasNaef/FrequencyMeasurements/wiki)
   * [Benchmark Results](https://github.com/ThomasNaef/FrequencyMeasurements/wiki/Frequency-Measurement-Methods-Benchmark-Results)
   * [Algorithms](https://github.com/ThomasNaef/FrequencyMeasurements/wiki/Algorithms)
-    * Frequency measurement with the derivative
+    * [With the derivative](https://github.com/ThomasNaef/FrequencyMeasurements/wiki/Frequency-measurement-with-the-derivative)
     * Chirp Z transform
     * IpDFT
     * Kalman filtering
