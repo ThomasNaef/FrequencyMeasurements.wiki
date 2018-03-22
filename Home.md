@@ -3,7 +3,7 @@ Welcome to the FrequencyMeasurements wiki!
 This repositoryy provides frequency measurement methods. 
 The definition of frequency measurement methods is necessary in order to obtain reproducible and comparable results of measurements conducted by different organisations using different instruments.
 
-This repositoryy provides source code for 
+This repository provides source code for 
 - the frequency measurement methods
 - reproduceable performance tests and accuracy analysis
   [Benchmark Results](https://github.com/ThomasNaef/FrequencyMeasurements/wiki/Frequency-Measurement-Methods-Benchmark-Results)
